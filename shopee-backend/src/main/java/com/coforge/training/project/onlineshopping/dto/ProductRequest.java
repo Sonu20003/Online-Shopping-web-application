@@ -1,0 +1,14 @@
+package com.coforge.training.project.onlineshopping.dto;
+
+import lombok.Data;
+import java.math.BigDecimal;
+
+@Data
+public class ProductRequest {
+    private String name;
+    private String description;
+    private String brand;
+    private BigDecimal price;
+    private Integer stockQuantity;
+    private String imageUrl;
+}
